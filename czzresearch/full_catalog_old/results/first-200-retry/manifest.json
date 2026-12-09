@@ -1,0 +1,30 @@
+{
+  "central_catalog": {
+    "filename": "gaia3_cstar_gmag13_30arcsec_v1.fits",
+    "rows": 1227509,
+    "sha256": "8a73e9e2c0481793dbb24b7fc2b28c57c58a2f6520a99e74179eec5c911580aa"
+  },
+  "guide_catalog": {
+    "filename": "gaia3_gstar_14gmag19_skycut.fits",
+    "rows": 43973844,
+    "sha256": "d553a1b755450b38c2411833ec0548ab70b3ff10a8293091ba18b742e8c38b1a"
+  },
+  "sample": "first-N",
+  "center_rows": 200,
+  "chunk_size": 50,
+  "code_sha256": {
+    "example.py": "c27d7ee1b1c244dda47bb20e6b6db7da6b1a5f82df050d646a1518e7ee801b10",
+    "field.py": "500c11df005db0c31806be3246cf309a3fc95f4d9a463d9737e0694f5167b3e2",
+    "legacy_rotation.py": "f1df5afac0eb9affab435b9e0000c96c04c8d1be0ac07c81b5e66ff10140a178",
+    "rotation.py": "7be74bd7d7c2abdac26d918b968d79dcdb55ae45ce3f3f045f43c1ed84c576b5",
+    "run_catalog.py": "8eb51d1cd3dca9908c9d94b2ef30cc5e9b2423e632b31f1ff315bfe778fbc3b6",
+    "summary.py": "2d1f42fbe8dc0091f9f370b27bcbb28ed433445273103cb4e1e1e1cb877f253b"
+  },
+  "libraries": {
+    "numpy": "1.24.3",
+    "scipy": "1.11.1",
+    "astropy": "5.1",
+    "pandas": "2.0.3",
+    "matplotlib": "3.7.2"
+  }
+}

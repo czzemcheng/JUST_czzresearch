@@ -1,0 +1,1 @@
+i think it's a very convenient way to note some points in my learning.

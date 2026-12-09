@@ -1,0 +1,31 @@
+{
+  "central_catalog": {
+    "filename": "gaia3_cstar_gmag13_30arcsec_v1.fits",
+    "rows": 1227509,
+    "sha256": "8a73e9e2c0481793dbb24b7fc2b28c57c58a2f6520a99e74179eec5c911580aa"
+  },
+  "guide_catalog": {
+    "filename": "gaia3_gstar_14gmag19_skycut.fits",
+    "rows": 43973844,
+    "sha256": "d553a1b755450b38c2411833ec0548ab70b3ff10a8293091ba18b742e8c38b1a"
+  },
+  "sample": "full",
+  "center_rows": 1227509,
+  "rotation_solver": "spherical_intervals_v1",
+  "chunk_size": 2000,
+  "code_sha256": {
+    "example.py": "c27d7ee1b1c244dda47bb20e6b6db7da6b1a5f82df050d646a1518e7ee801b10",
+    "field.py": "07da3495155cd120f167f7a2cd6a9856d601993526f6e960b439788ae8b8cb7a",
+    "legacy_rotation.py": "f1df5afac0eb9affab435b9e0000c96c04c8d1be0ac07c81b5e66ff10140a178",
+    "rotation.py": "4b821e3b08d02659c9b730cfb99bf3df77c94bb887cd1793393b59b05ca30904",
+    "run_catalog.py": "b1848979481662eecff1061eef44b515755c3e81dcb6def22ee073964a231fa5",
+    "summary.py": "c50ff7a16c4328e1923b522c77e84f196c5ac88c3565cb6ce0a35c0261fa79ae"
+  },
+  "libraries": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "astropy": "8.0.1",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0"
+  }
+}
